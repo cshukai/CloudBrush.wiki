@@ -1,9 +1,7 @@
 
 #merge redundant read
-##BrushAssembler.java
-###preprocessing
+BrushAssembler.java -- preprocessing
 
 
 #alignment -> graph
-##BrushAssembler.java
-###buildOverlap
+BrushAssembler.java--buildOverlap
